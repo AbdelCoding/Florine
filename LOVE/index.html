@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For Florine 💖</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;1,500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Background Music -->
+  <audio id="bgMusic" preload="auto">
+    <source src="music.mp3" type="audio/mpeg">
+    Your browser does not support audio.
+  </audio>
+
+  <!-- Background & Overlay -->
+  <div class="background"></div>
+  <div class="overlay"></div>
+
+  <main class="container">
+    <!-- Profile Picture -->
+    <div class="profile-pic">
+      <img id="profileImage" src="F2.jpg" alt="Florine">
+    </div>
+
+    <!-- Header -->
+    <h1>
+      For you, <span id="herName">Florine 💖</span><br>
+      <span id="myName">Abdel 💫</span>
+    </h1>
+
+    <!-- Counter -->
+    <div id="counter"></div>
+
+    <!-- Reveal Button -->
+    <button id="revealBtn">💖 Click here, Florine</button>
+    <button id="musicBtn" class="music-btn hidden">⏸️ Pause music</button>
+
+    <!-- Secret Message -->
+    <div id="secretMessage"></div>
+
+    <!-- Final Line -->
+    <div id="finalLine">Here’s to us, officially 💖</div>
+
+    <!-- Confetti Canvas -->
+    <canvas id="confettiCanvas"></canvas>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
